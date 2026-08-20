@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the Zenodo record."
+title: "Processed data and code for spatiotemporal fault-response partitioning"
+type: dataset
+authors:
+  - family-names: Ma
+    given-names: Yangqi
+  - family-names: Liang
+    given-names: Bing
+  - family-names: Sun
+    given-names: Weiji
+  - family-names: He
+    given-names: Shi
+  - family-names: Liang
+    given-names: Bo
+version: 1.0.0
+date-released: 2026-08-20
+repository-code: "https://github.com/yqma7980/faulted-reservoir-caprock-response-partitioning"
+doi: 10.5281/zenodo.22021733
+license: CC-BY-4.0

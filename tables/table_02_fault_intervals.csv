@@ -1,0 +1,4 @@
+interval,depth_below_model_top_m,model_y_range_m,along_fault_range_m,geological_role
+S_R,450-600,400-550,230.9401-404.1452,Reservoir-connected interval
+S_C,350-450,550-650,404.1452-519.6152,Caprock-crossing interval
+S_T,300-350,650-700,519.6152-577.3503,Upper fault-barrier interval

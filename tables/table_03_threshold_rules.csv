@@ -1,0 +1,6 @@
+quantity,base_rule,factors,interpretation
+Pressure or stress response,50000 Pa,"0.5, 1, 2",Diagnostic interval-mean gate
+Saturation response,1e-4,"0.5, 1, 2",Diagnostic only
+Slip tendency or friction utilization,0.005,"0.5, 1, 2",Diagnostic only
+Persistent onset,Current and next checkpoint exceed gate,fixed,Not an exact physical onset time
+Dominance,Lead over second interval >= 0.05,fixed,No row-order tie break

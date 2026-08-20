@@ -1,0 +1,8 @@
+kind,id,label,from_id,to_id
+node,flow,Accepted two-phase-flow snapshots,,
+node,transfer,Prescribed field transfer,,
+node,mechanics,Independent quasi-static mechanics,,
+node,diagnostics,Interval diagnostics and sensitivity,,
+edge,e1,,flow,transfer
+edge,e2,,transfer,mechanics
+edge,e3,,mechanics,diagnostics

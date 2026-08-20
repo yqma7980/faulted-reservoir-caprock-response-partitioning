@@ -1,0 +1,7 @@
+item,registered_value,boundary
+Computational route,Accepted two-phase flow -> field transfer -> quasi-static mechanics,No mechanics-to-flow return
+Primary case,M0 baseline trajectory,M1/M2 support early-stage sensitivity only
+Registered checkpoints,"30 d, 1 yr, 2 yr, 3 yr, 4 yr, 5 yr, +30 d, +90 d",No interpolation
+Spatial sensitivity,27 bin-width and interval-boundary variants,Registered population only
+Threshold sensitivity,"0.5x, 1x, 2x",Not tuned after viewing results
+Primary response families,Positive pressure increment and signed-shear change,Pressure variants are one family
