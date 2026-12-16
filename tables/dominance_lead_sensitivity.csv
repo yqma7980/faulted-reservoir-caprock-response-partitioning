@@ -1,0 +1,121 @@
+case,dip_deg,cp_code,lead_margin_pp,hydraulic_3int,hydraulic_3int_lead_pp,shear_3int,shear_3int_lead_pp,shear_4int,shear_4int_lead_pp,cross_domain_state
+RA_B00_60,60.0,30d,0.0,Below threshold,0.0,S_R-dominated,37.71323811316347,S_R-dominated,6.851372429831337,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,30d,2.5,Below threshold,0.0,S_R-dominated,37.71323811316347,S_R-dominated,6.851372429831337,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,30d,5.0,Below threshold,0.0,S_R-dominated,37.71323811316347,S_R-dominated,6.851372429831337,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,30d,7.5,Below threshold,0.0,S_R-dominated,37.71323811316347,Tied (<5 pp lead),6.851372429831337,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,30d,10.0,Below threshold,0.0,S_R-dominated,37.71323811316347,Tied (<5 pp lead),6.851372429831337,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,30d,15.0,Below threshold,0.0,S_R-dominated,37.71323811316347,Tied (<5 pp lead),6.851372429831337,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,1yr,0.0,Below threshold,0.0,S_R-dominated,23.984068340529557,S_R-dominated,7.829575934587457,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,1yr,2.5,Below threshold,0.0,S_R-dominated,23.984068340529557,S_R-dominated,7.829575934587457,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,1yr,5.0,Below threshold,0.0,S_R-dominated,23.984068340529557,S_R-dominated,7.829575934587457,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,1yr,7.5,Below threshold,0.0,S_R-dominated,23.984068340529557,S_R-dominated,7.829575934587457,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,1yr,10.0,Below threshold,0.0,S_R-dominated,23.984068340529557,Tied (<5 pp lead),7.829575934587457,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,1yr,15.0,Below threshold,0.0,S_R-dominated,23.984068340529557,Tied (<5 pp lead),7.829575934587457,Hydraulic inactive (mechanical only)
+RA_B00_60,60.0,2yr,0.0,S_R-dominated,10.387892314520219,S_R-dominated,18.636768396206627,S_R-dominated,8.107857627665844,Co-located
+RA_B00_60,60.0,2yr,2.5,S_R-dominated,10.387892314520219,S_R-dominated,18.636768396206627,S_R-dominated,8.107857627665844,Co-located
+RA_B00_60,60.0,2yr,5.0,S_R-dominated,10.387892314520219,S_R-dominated,18.636768396206627,S_R-dominated,8.107857627665844,Co-located
+RA_B00_60,60.0,2yr,7.5,S_R-dominated,10.387892314520219,S_R-dominated,18.636768396206627,S_R-dominated,8.107857627665844,Co-located
+RA_B00_60,60.0,2yr,10.0,S_R-dominated,10.387892314520219,S_R-dominated,18.636768396206627,Tied (<5 pp lead),8.107857627665844,Co-located
+RA_B00_60,60.0,2yr,15.0,Tied (<5 pp lead),10.387892314520219,S_R-dominated,18.636768396206627,Tied (<5 pp lead),8.107857627665844,Unresolved tie
+RA_B00_60,60.0,3yr,0.0,S_R-dominated,11.38087749795767,S_R-dominated,16.042769005372065,S_R-dominated,8.315757563206999,Co-located
+RA_B00_60,60.0,3yr,2.5,S_R-dominated,11.38087749795767,S_R-dominated,16.042769005372065,S_R-dominated,8.315757563206999,Co-located
+RA_B00_60,60.0,3yr,5.0,S_R-dominated,11.38087749795767,S_R-dominated,16.042769005372065,S_R-dominated,8.315757563206999,Co-located
+RA_B00_60,60.0,3yr,7.5,S_R-dominated,11.38087749795767,S_R-dominated,16.042769005372065,S_R-dominated,8.315757563206999,Co-located
+RA_B00_60,60.0,3yr,10.0,S_R-dominated,11.38087749795767,S_R-dominated,16.042769005372065,Tied (<5 pp lead),8.315757563206999,Co-located
+RA_B00_60,60.0,3yr,15.0,Tied (<5 pp lead),11.38087749795767,S_R-dominated,16.042769005372065,Tied (<5 pp lead),8.315757563206999,Unresolved tie
+RA_B00_60,60.0,4yr,0.0,S_R-dominated,7.795935047225172,S_R-dominated,14.4969905729745,S_R-dominated,8.43389316907605,Co-located
+RA_B00_60,60.0,4yr,2.5,S_R-dominated,7.795935047225172,S_R-dominated,14.4969905729745,S_R-dominated,8.43389316907605,Co-located
+RA_B00_60,60.0,4yr,5.0,S_R-dominated,7.795935047225172,S_R-dominated,14.4969905729745,S_R-dominated,8.43389316907605,Co-located
+RA_B00_60,60.0,4yr,7.5,S_R-dominated,7.795935047225172,S_R-dominated,14.4969905729745,S_R-dominated,8.43389316907605,Co-located
+RA_B00_60,60.0,4yr,10.0,Tied (<5 pp lead),7.795935047225172,S_R-dominated,14.4969905729745,Tied (<5 pp lead),8.43389316907605,Unresolved tie
+RA_B00_60,60.0,4yr,15.0,Tied (<5 pp lead),7.795935047225172,Tied (<5 pp lead),14.4969905729745,Tied (<5 pp lead),8.43389316907605,Unresolved tie
+RA_B00_60,60.0,5yr,0.0,S_R-dominated,2.6410633234851044,S_R-dominated,13.448234284903648,S_R-dominated,8.488877132280493,Co-located
+RA_B00_60,60.0,5yr,2.5,S_R-dominated,2.6410633234851044,S_R-dominated,13.448234284903648,S_R-dominated,8.488877132280493,Co-located
+RA_B00_60,60.0,5yr,5.0,Tied (<5 pp lead),2.6410633234851044,S_R-dominated,13.448234284903648,S_R-dominated,8.488877132280493,Unresolved tie
+RA_B00_60,60.0,5yr,7.5,Tied (<5 pp lead),2.6410633234851044,S_R-dominated,13.448234284903648,S_R-dominated,8.488877132280493,Unresolved tie
+RA_B00_60,60.0,5yr,10.0,Tied (<5 pp lead),2.6410633234851044,S_R-dominated,13.448234284903648,Tied (<5 pp lead),8.488877132280493,Unresolved tie
+RA_B00_60,60.0,5yr,15.0,Tied (<5 pp lead),2.6410633234851044,Tied (<5 pp lead),13.448234284903648,Tied (<5 pp lead),8.488877132280493,Unresolved tie
+RA_B00_60,60.0,5yr30d,0.0,S_R-dominated,1.9473512841962304,S_R-dominated,13.302204696554803,S_R-dominated,8.400100072826339,Co-located
+RA_B00_60,60.0,5yr30d,2.5,Tied (<5 pp lead),1.9473512841962304,S_R-dominated,13.302204696554803,S_R-dominated,8.400100072826339,Unresolved tie
+RA_B00_60,60.0,5yr30d,5.0,Tied (<5 pp lead),1.9473512841962304,S_R-dominated,13.302204696554803,S_R-dominated,8.400100072826339,Unresolved tie
+RA_B00_60,60.0,5yr30d,7.5,Tied (<5 pp lead),1.9473512841962304,S_R-dominated,13.302204696554803,S_R-dominated,8.400100072826339,Unresolved tie
+RA_B00_60,60.0,5yr30d,10.0,Tied (<5 pp lead),1.9473512841962304,S_R-dominated,13.302204696554803,Tied (<5 pp lead),8.400100072826339,Unresolved tie
+RA_B00_60,60.0,5yr30d,15.0,Tied (<5 pp lead),1.9473512841962304,Tied (<5 pp lead),13.302204696554803,Tied (<5 pp lead),8.400100072826339,Unresolved tie
+RA_B00_60,60.0,5yr90d,0.0,S_R-dominated,0.6000981116110637,S_R-dominated,12.998292529310817,S_R-dominated,8.208964064339092,Co-located
+RA_B00_60,60.0,5yr90d,2.5,Tied (<5 pp lead),0.6000981116110637,S_R-dominated,12.998292529310817,S_R-dominated,8.208964064339092,Unresolved tie
+RA_B00_60,60.0,5yr90d,5.0,Tied (<5 pp lead),0.6000981116110637,S_R-dominated,12.998292529310817,S_R-dominated,8.208964064339092,Unresolved tie
+RA_B00_60,60.0,5yr90d,7.5,Tied (<5 pp lead),0.6000981116110637,S_R-dominated,12.998292529310817,S_R-dominated,8.208964064339092,Unresolved tie
+RA_B00_60,60.0,5yr90d,10.0,Tied (<5 pp lead),0.6000981116110637,S_R-dominated,12.998292529310817,Tied (<5 pp lead),8.208964064339092,Unresolved tie
+RA_B00_60,60.0,5yr90d,15.0,Tied (<5 pp lead),0.6000981116110637,Tied (<5 pp lead),12.998292529310817,Tied (<5 pp lead),8.208964064339092,Unresolved tie
+RA_G01_45,45.0,30d,0.0,Below threshold,0.0,S_R-dominated,51.827567149506656,S_R-dominated,20.088758658045148,Hydraulic inactive (mechanical only)
+RA_G01_45,45.0,30d,2.5,Below threshold,0.0,S_R-dominated,51.827567149506656,S_R-dominated,20.088758658045148,Hydraulic inactive (mechanical only)
+RA_G01_45,45.0,30d,5.0,Below threshold,0.0,S_R-dominated,51.827567149506656,S_R-dominated,20.088758658045148,Hydraulic inactive (mechanical only)
+RA_G01_45,45.0,30d,7.5,Below threshold,0.0,S_R-dominated,51.827567149506656,S_R-dominated,20.088758658045148,Hydraulic inactive (mechanical only)
+RA_G01_45,45.0,30d,10.0,Below threshold,0.0,S_R-dominated,51.827567149506656,S_R-dominated,20.088758658045148,Hydraulic inactive (mechanical only)
+RA_G01_45,45.0,30d,15.0,Below threshold,0.0,S_R-dominated,51.827567149506656,S_R-dominated,20.088758658045148,Hydraulic inactive (mechanical only)
+RA_G01_45,45.0,1yr,0.0,S_R-dominated,22.992138982549136,S_R-dominated,34.99781709951764,S_R-dominated,18.88308663603992,Co-located
+RA_G01_45,45.0,1yr,2.5,S_R-dominated,22.992138982549136,S_R-dominated,34.99781709951764,S_R-dominated,18.88308663603992,Co-located
+RA_G01_45,45.0,1yr,5.0,S_R-dominated,22.992138982549136,S_R-dominated,34.99781709951764,S_R-dominated,18.88308663603992,Co-located
+RA_G01_45,45.0,1yr,7.5,S_R-dominated,22.992138982549136,S_R-dominated,34.99781709951764,S_R-dominated,18.88308663603992,Co-located
+RA_G01_45,45.0,1yr,10.0,S_R-dominated,22.992138982549136,S_R-dominated,34.99781709951764,S_R-dominated,18.88308663603992,Co-located
+RA_G01_45,45.0,1yr,15.0,S_R-dominated,22.992138982549136,S_R-dominated,34.99781709951764,S_R-dominated,18.88308663603992,Co-located
+RA_G01_45,45.0,5yr,0.0,S_R-dominated,4.582125764527001,S_R-dominated,21.991482852777782,S_R-dominated,16.60773496946505,Co-located
+RA_G01_45,45.0,5yr,2.5,S_R-dominated,4.582125764527001,S_R-dominated,21.991482852777782,S_R-dominated,16.60773496946505,Co-located
+RA_G01_45,45.0,5yr,5.0,Tied (<5 pp lead),4.582125764527001,S_R-dominated,21.991482852777782,S_R-dominated,16.60773496946505,Unresolved tie
+RA_G01_45,45.0,5yr,7.5,Tied (<5 pp lead),4.582125764527001,S_R-dominated,21.991482852777782,S_R-dominated,16.60773496946505,Unresolved tie
+RA_G01_45,45.0,5yr,10.0,Tied (<5 pp lead),4.582125764527001,S_R-dominated,21.991482852777782,S_R-dominated,16.60773496946505,Unresolved tie
+RA_G01_45,45.0,5yr,15.0,Tied (<5 pp lead),4.582125764527001,S_R-dominated,21.991482852777782,S_R-dominated,16.60773496946505,Unresolved tie
+RA_G01_45,45.0,5yr90d,0.0,S_R-dominated,3.5722508472142533,S_R-dominated,21.37653061841428,S_R-dominated,16.135805829881285,Co-located
+RA_G01_45,45.0,5yr90d,2.5,S_R-dominated,3.5722508472142533,S_R-dominated,21.37653061841428,S_R-dominated,16.135805829881285,Co-located
+RA_G01_45,45.0,5yr90d,5.0,Tied (<5 pp lead),3.5722508472142533,S_R-dominated,21.37653061841428,S_R-dominated,16.135805829881285,Unresolved tie
+RA_G01_45,45.0,5yr90d,7.5,Tied (<5 pp lead),3.5722508472142533,S_R-dominated,21.37653061841428,S_R-dominated,16.135805829881285,Unresolved tie
+RA_G01_45,45.0,5yr90d,10.0,Tied (<5 pp lead),3.5722508472142533,S_R-dominated,21.37653061841428,S_R-dominated,16.135805829881285,Unresolved tie
+RA_G01_45,45.0,5yr90d,15.0,Tied (<5 pp lead),3.5722508472142533,S_R-dominated,21.37653061841428,S_R-dominated,16.135805829881285,Unresolved tie
+RA_G02_75,75.0,30d,0.0,Below threshold,0.0,S_R-dominated,26.926775082362926,S_L-dominated,1.0810019479877253,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,30d,2.5,Below threshold,0.0,S_R-dominated,26.926775082362926,Tied (<5 pp lead),1.0810019479877253,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,30d,5.0,Below threshold,0.0,S_R-dominated,26.926775082362926,Tied (<5 pp lead),1.0810019479877253,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,30d,7.5,Below threshold,0.0,S_R-dominated,26.926775082362926,Tied (<5 pp lead),1.0810019479877253,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,30d,10.0,Below threshold,0.0,S_R-dominated,26.926775082362926,Tied (<5 pp lead),1.0810019479877253,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,30d,15.0,Below threshold,0.0,S_R-dominated,26.926775082362926,Tied (<5 pp lead),1.0810019479877253,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,1yr,0.0,Below threshold,0.0,S_R-dominated,17.329132374025804,S_R-dominated,1.9418715549623267,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,1yr,2.5,Below threshold,0.0,S_R-dominated,17.329132374025804,Tied (<5 pp lead),1.9418715549623267,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,1yr,5.0,Below threshold,0.0,S_R-dominated,17.329132374025804,Tied (<5 pp lead),1.9418715549623267,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,1yr,7.5,Below threshold,0.0,S_R-dominated,17.329132374025804,Tied (<5 pp lead),1.9418715549623267,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,1yr,10.0,Below threshold,0.0,S_R-dominated,17.329132374025804,Tied (<5 pp lead),1.9418715549623267,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,1yr,15.0,Below threshold,0.0,S_R-dominated,17.329132374025804,Tied (<5 pp lead),1.9418715549623267,Hydraulic inactive (mechanical only)
+RA_G02_75,75.0,5yr,0.0,S_R-dominated,2.432770244072191,S_R-dominated,9.600194792032395,S_R-dominated,3.4674576466804217,Co-located
+RA_G02_75,75.0,5yr,2.5,Tied (<5 pp lead),2.432770244072191,S_R-dominated,9.600194792032395,S_R-dominated,3.4674576466804217,Unresolved tie
+RA_G02_75,75.0,5yr,5.0,Tied (<5 pp lead),2.432770244072191,S_R-dominated,9.600194792032395,Tied (<5 pp lead),3.4674576466804217,Unresolved tie
+RA_G02_75,75.0,5yr,7.5,Tied (<5 pp lead),2.432770244072191,S_R-dominated,9.600194792032395,Tied (<5 pp lead),3.4674576466804217,Unresolved tie
+RA_G02_75,75.0,5yr,10.0,Tied (<5 pp lead),2.432770244072191,Tied (<5 pp lead),9.600194792032395,Tied (<5 pp lead),3.4674576466804217,Unresolved tie
+RA_G02_75,75.0,5yr,15.0,Tied (<5 pp lead),2.432770244072191,Tied (<5 pp lead),9.600194792032395,Tied (<5 pp lead),3.4674576466804217,Unresolved tie
+RA_G02_75,75.0,5yr90d,0.0,S_R-dominated,0.3274335694441577,S_R-dominated,9.27314073445647,S_R-dominated,3.3145615051975827,Co-located
+RA_G02_75,75.0,5yr90d,2.5,Tied (<5 pp lead),0.3274335694441577,S_R-dominated,9.27314073445647,S_R-dominated,3.3145615051975827,Unresolved tie
+RA_G02_75,75.0,5yr90d,5.0,Tied (<5 pp lead),0.3274335694441577,S_R-dominated,9.27314073445647,Tied (<5 pp lead),3.3145615051975827,Unresolved tie
+RA_G02_75,75.0,5yr90d,7.5,Tied (<5 pp lead),0.3274335694441577,S_R-dominated,9.27314073445647,Tied (<5 pp lead),3.3145615051975827,Unresolved tie
+RA_G02_75,75.0,5yr90d,10.0,Tied (<5 pp lead),0.3274335694441577,Tied (<5 pp lead),9.27314073445647,Tied (<5 pp lead),3.3145615051975827,Unresolved tie
+RA_G02_75,75.0,5yr90d,15.0,Tied (<5 pp lead),0.3274335694441577,Tied (<5 pp lead),9.27314073445647,Tied (<5 pp lead),3.3145615051975827,Unresolved tie
+RA_C2_NORELIEF_60,60.0,30d,0.0,Below threshold,0.0,S_R-dominated,3.0493668771195415,S_R-dominated,2.42256628817471,Hydraulic inactive (mechanical only)
+RA_C2_NORELIEF_60,60.0,30d,2.5,Below threshold,0.0,S_R-dominated,3.0493668771195415,Tied (<5 pp lead),2.42256628817471,Hydraulic inactive (mechanical only)
+RA_C2_NORELIEF_60,60.0,30d,5.0,Below threshold,0.0,Tied (<5 pp lead),3.0493668771195415,Tied (<5 pp lead),2.42256628817471,Hydraulic inactive (mechanical only)
+RA_C2_NORELIEF_60,60.0,30d,7.5,Below threshold,0.0,Tied (<5 pp lead),3.0493668771195415,Tied (<5 pp lead),2.42256628817471,Hydraulic inactive (mechanical only)
+RA_C2_NORELIEF_60,60.0,30d,10.0,Below threshold,0.0,Tied (<5 pp lead),3.0493668771195415,Tied (<5 pp lead),2.42256628817471,Hydraulic inactive (mechanical only)
+RA_C2_NORELIEF_60,60.0,30d,15.0,Below threshold,0.0,Tied (<5 pp lead),3.0493668771195415,Tied (<5 pp lead),2.42256628817471,Hydraulic inactive (mechanical only)
+RA_C2_NORELIEF_60,60.0,1yr,0.0,S_R-dominated,22.737467571797488,S_R-dominated,0.9203214048285058,S_R-dominated,0.741658225145736,Co-located
+RA_C2_NORELIEF_60,60.0,1yr,2.5,S_R-dominated,22.737467571797488,Tied (<5 pp lead),0.9203214048285058,Tied (<5 pp lead),0.741658225145736,Unresolved tie
+RA_C2_NORELIEF_60,60.0,1yr,5.0,S_R-dominated,22.737467571797488,Tied (<5 pp lead),0.9203214048285058,Tied (<5 pp lead),0.741658225145736,Unresolved tie
+RA_C2_NORELIEF_60,60.0,1yr,7.5,S_R-dominated,22.737467571797488,Tied (<5 pp lead),0.9203214048285058,Tied (<5 pp lead),0.741658225145736,Unresolved tie
+RA_C2_NORELIEF_60,60.0,1yr,10.0,S_R-dominated,22.737467571797488,Tied (<5 pp lead),0.9203214048285058,Tied (<5 pp lead),0.741658225145736,Unresolved tie
+RA_C2_NORELIEF_60,60.0,1yr,15.0,S_R-dominated,22.737467571797488,Tied (<5 pp lead),0.9203214048285058,Tied (<5 pp lead),0.741658225145736,Unresolved tie
+RA_C2_NORELIEF_60,60.0,5yr,0.0,S_R-dominated,20.162968376763857,S_C-dominated,5.972187149085062,S_C-dominated,5.259662428980871,Hydraulically & mechanically partitioned
+RA_C2_NORELIEF_60,60.0,5yr,2.5,S_R-dominated,20.162968376763857,S_C-dominated,5.972187149085062,S_C-dominated,5.259662428980871,Hydraulically & mechanically partitioned
+RA_C2_NORELIEF_60,60.0,5yr,5.0,S_R-dominated,20.162968376763857,S_C-dominated,5.972187149085062,S_C-dominated,5.259662428980871,Hydraulically & mechanically partitioned
+RA_C2_NORELIEF_60,60.0,5yr,7.5,S_R-dominated,20.162968376763857,Tied (<5 pp lead),5.972187149085062,Tied (<5 pp lead),5.259662428980871,Unresolved tie
+RA_C2_NORELIEF_60,60.0,5yr,10.0,S_R-dominated,20.162968376763857,Tied (<5 pp lead),5.972187149085062,Tied (<5 pp lead),5.259662428980871,Unresolved tie
+RA_C2_NORELIEF_60,60.0,5yr,15.0,S_R-dominated,20.162968376763857,Tied (<5 pp lead),5.972187149085062,Tied (<5 pp lead),5.259662428980871,Unresolved tie
+RA_C2_NORELIEF_60,60.0,5yr90d,0.0,S_R-dominated,19.863688138573416,S_C-dominated,6.618439455892427,S_C-dominated,5.947014322615718,Hydraulically & mechanically partitioned
+RA_C2_NORELIEF_60,60.0,5yr90d,2.5,S_R-dominated,19.863688138573416,S_C-dominated,6.618439455892427,S_C-dominated,5.947014322615718,Hydraulically & mechanically partitioned
+RA_C2_NORELIEF_60,60.0,5yr90d,5.0,S_R-dominated,19.863688138573416,S_C-dominated,6.618439455892427,S_C-dominated,5.947014322615718,Hydraulically & mechanically partitioned
+RA_C2_NORELIEF_60,60.0,5yr90d,7.5,S_R-dominated,19.863688138573416,Tied (<5 pp lead),6.618439455892427,Tied (<5 pp lead),5.947014322615718,Unresolved tie
+RA_C2_NORELIEF_60,60.0,5yr90d,10.0,S_R-dominated,19.863688138573416,Tied (<5 pp lead),6.618439455892427,Tied (<5 pp lead),5.947014322615718,Unresolved tie
+RA_C2_NORELIEF_60,60.0,5yr90d,15.0,S_R-dominated,19.863688138573416,Tied (<5 pp lead),6.618439455892427,Tied (<5 pp lead),5.947014322615718,Unresolved tie

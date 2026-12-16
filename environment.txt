@@ -1,7 +1,4 @@
-Release: 1.0.0
-Operating system used for release QA: Windows
-Python: 3.12
-Required packages: see requirements.txt
-Plot outputs: PDF, SVG, and PNG
-Random inputs: none
-
+Python 3.11+
+numpy >= 1.24
+pandas >= 2.0
+matplotlib >= 3.7 (Times New Roman / STIX serif vector backend, pdf.fonttype=42)

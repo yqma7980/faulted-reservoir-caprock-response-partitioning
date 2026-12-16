@@ -1,0 +1,809 @@
+threshold_kpa,cp_code,cp_label,time_s,max_target_dpw_pos_kpa,max_target_abs_dtau_kpa,hydraulic_3int,shear_3int,cross_domain_state
+20,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+21,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+22,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+23,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+24,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+25,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+26,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+27,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+28,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+29,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+30,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+31,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+32,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+33,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+34,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+35,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+36,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+37,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+38,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+39,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+40,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+41,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+42,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+43,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+44,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+45,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+46,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+47,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+48,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+49,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+50,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+51,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+52,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+53,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+54,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+55,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+56,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+57,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+58,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+59,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+60,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+61,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+62,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+63,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+64,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+65,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+66,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+67,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+68,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+69,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+70,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+71,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+72,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+73,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+74,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+75,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+76,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+77,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+78,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+79,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+80,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+81,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+82,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+83,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+84,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+85,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+86,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+87,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+88,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+89,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+90,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+91,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+92,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+93,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+94,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+95,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+96,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+97,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+98,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+99,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+100,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+101,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+102,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+103,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+104,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+105,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+106,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+107,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+108,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+109,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+110,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+111,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+112,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+113,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+114,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+115,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+116,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+117,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+118,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+119,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+120,30d,30 d,2592000.0,0.0,182.53689697106662,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+20,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+21,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+22,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+23,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+24,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+25,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+26,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+27,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+28,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+29,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+30,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+31,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+32,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+33,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+34,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+35,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+36,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+37,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+38,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+39,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+40,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+41,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+42,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+43,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+44,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+45,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+46,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+47,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+48,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+49,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+50,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+51,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+52,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+53,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+54,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+55,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+56,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+57,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+58,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+59,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+60,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+61,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+62,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+63,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+64,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+65,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+66,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+67,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+68,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+69,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+70,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+71,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+72,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+73,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+74,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+75,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+76,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+77,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+78,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+79,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+80,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+81,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+82,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+83,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+84,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+85,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+86,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+87,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+88,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+89,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+90,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+91,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+92,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+93,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+94,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+95,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+96,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+97,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+98,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+99,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+100,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+101,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+102,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+103,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+104,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+105,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+106,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+107,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+108,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+109,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+110,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+111,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+112,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+113,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+114,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+115,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+116,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+117,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+118,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+119,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+120,1yr,1 yr,31536000.0,29.17913805477193,240.19620761074978,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+20,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+21,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+22,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+23,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+24,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+25,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+26,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+27,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+28,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+29,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+30,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+31,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+32,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+33,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+34,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+35,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+36,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+37,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+38,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+39,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+40,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+41,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+42,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+43,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+44,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+45,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+46,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+47,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+48,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+49,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+50,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+51,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+52,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+53,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+54,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+55,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+56,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+57,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+58,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+59,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+60,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+61,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+62,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+63,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+64,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+65,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+66,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+67,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+68,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+69,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+70,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+71,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+72,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+73,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+74,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+75,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+76,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+77,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+78,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+79,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+80,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+81,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+82,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+83,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+84,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+85,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+86,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+87,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+88,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+89,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+90,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+91,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+92,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+93,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+94,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+95,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+96,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+97,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+98,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+99,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+100,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+101,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+102,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+103,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+104,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+105,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+106,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+107,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+108,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+109,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+110,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+111,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+112,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+113,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+114,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+115,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+116,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+117,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+118,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+119,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+120,2yr,2 yr,63072000.0,141.43097209028363,283.16690597064905,S_R-dominated,S_R-dominated,Co-located
+20,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+21,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+22,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+23,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+24,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+25,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+26,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+27,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+28,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+29,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+30,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+31,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+32,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+33,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+34,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+35,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+36,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+37,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+38,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+39,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+40,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+41,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+42,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+43,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+44,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+45,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+46,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+47,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+48,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+49,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+50,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+51,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+52,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+53,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+54,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+55,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+56,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+57,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+58,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+59,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+60,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+61,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+62,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+63,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+64,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+65,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+66,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+67,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+68,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+69,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+70,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+71,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+72,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+73,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+74,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+75,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+76,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+77,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+78,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+79,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+80,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+81,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+82,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+83,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+84,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+85,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+86,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+87,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+88,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+89,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+90,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+91,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+92,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+93,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+94,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+95,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+96,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+97,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+98,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+99,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+100,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+101,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+102,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+103,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+104,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+105,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+106,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+107,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+108,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+109,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+110,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+111,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+112,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+113,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+114,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+115,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+116,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+117,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+118,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+119,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+120,3yr,3 yr,94608000.0,227.07634469958668,328.0487930708772,S_R-dominated,S_R-dominated,Co-located
+20,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+21,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+22,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+23,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+24,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+25,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+26,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+27,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+28,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+29,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+30,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+31,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+32,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+33,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+34,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+35,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+36,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+37,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+38,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+39,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+40,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+41,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+42,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+43,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+44,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+45,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+46,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+47,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+48,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+49,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+50,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+51,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+52,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+53,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+54,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+55,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+56,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+57,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+58,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+59,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+60,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+61,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+62,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+63,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+64,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+65,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+66,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+67,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+68,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+69,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+70,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+71,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+72,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+73,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+74,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+75,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+76,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+77,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+78,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+79,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+80,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+81,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+82,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+83,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+84,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+85,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+86,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+87,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+88,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+89,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+90,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+91,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+92,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+93,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+94,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+95,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+96,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+97,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+98,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+99,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+100,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+101,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+102,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+103,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+104,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+105,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+106,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+107,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+108,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+109,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+110,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+111,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+112,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+113,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+114,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+115,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+116,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+117,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+118,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+119,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+120,4yr,4 yr,126144000.0,312.23043964016665,362.3889094306967,S_R-dominated,S_R-dominated,Co-located
+20,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+21,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+22,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+23,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+24,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+25,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+26,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+27,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+28,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+29,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+30,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+31,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+32,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+33,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+34,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+35,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+36,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+37,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+38,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+39,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+40,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+41,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+42,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+43,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+44,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+45,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+46,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+47,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+48,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+49,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+50,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+51,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+52,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+53,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+54,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+55,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+56,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+57,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+58,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+59,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+60,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+61,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+62,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+63,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+64,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+65,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+66,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+67,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+68,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+69,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+70,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+71,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+72,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+73,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+74,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+75,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+76,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+77,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+78,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+79,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+80,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+81,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+82,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+83,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+84,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+85,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+86,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+87,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+88,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+89,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+90,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+91,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+92,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+93,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+94,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+95,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+96,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+97,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+98,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+99,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+100,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+101,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+102,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+103,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+104,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+105,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+106,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+107,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+108,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+109,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+110,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+111,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+112,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+113,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+114,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+115,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+116,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+117,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+118,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+119,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+120,5yr,5 yr,157680000.0,407.29345664928394,388.1186760711564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+20,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+21,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+22,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+23,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+24,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+25,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+26,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+27,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+28,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+29,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+30,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+31,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+32,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+33,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+34,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+35,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+36,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+37,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+38,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+39,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+40,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+41,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+42,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+43,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+44,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+45,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+46,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+47,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+48,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+49,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+50,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+51,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+52,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+53,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+54,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+55,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+56,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+57,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+58,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+59,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+60,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+61,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+62,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+63,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+64,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+65,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+66,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+67,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+68,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+69,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+70,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+71,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+72,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+73,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+74,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+75,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+76,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+77,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+78,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+79,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+80,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+81,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+82,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+83,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+84,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+85,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+86,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+87,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+88,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+89,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+90,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+91,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+92,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+93,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+94,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+95,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+96,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+97,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+98,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+99,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+100,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+101,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+102,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+103,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+104,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+105,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+106,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+107,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+108,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+109,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+110,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+111,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+112,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+113,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+114,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+115,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+116,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+117,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+118,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+119,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+120,5yr30d,5 yr + 30 d,160272000.0,397.4148171752502,371.7585220883457,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+20,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+21,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+22,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+23,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+24,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+25,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+26,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+27,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+28,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+29,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+30,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+31,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+32,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+33,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+34,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+35,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+36,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+37,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+38,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+39,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+40,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+41,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+42,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+43,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+44,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+45,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+46,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+47,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+48,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+49,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+50,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+51,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+52,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+53,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+54,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+55,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+56,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+57,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+58,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+59,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+60,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+61,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+62,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+63,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+64,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+65,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+66,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+67,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+68,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+69,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+70,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+71,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+72,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+73,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+74,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+75,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+76,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+77,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+78,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+79,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+80,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+81,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+82,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+83,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+84,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+85,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+86,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+87,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+88,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+89,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+90,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+91,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+92,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+93,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+94,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+95,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+96,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+97,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+98,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+99,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+100,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+101,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+102,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+103,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+104,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+105,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+106,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+107,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+108,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+109,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+110,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+111,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+112,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+113,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+114,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+115,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+116,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+117,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+118,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+119,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+120,5yr90d,5 yr + 90 d,165456000.0,379.5388972260523,341.7703505732564,Tied (<5 pp lead),S_R-dominated,Unresolved tie

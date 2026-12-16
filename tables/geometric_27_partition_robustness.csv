@@ -1,0 +1,649 @@
+bin_width_m,y_rc_m,y_ct_m,threshold_kpa,cp_code,cp_label,hydraulic_3int,shear_3int,cross_domain_state
+2.5,545.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,545.0,645.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,545.0,645.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,645.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,545.0,645.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,645.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,545.0,645.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,645.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,545.0,650.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,545.0,650.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,650.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,545.0,650.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,650.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,545.0,650.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,650.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,545.0,655.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,25.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,25.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,545.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,655.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,50.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,50.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,545.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,545.0,655.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,100.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,545.0,655.0,100.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,550.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,550.0,645.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,645.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,645.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,645.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,645.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,645.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,645.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,645.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,645.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,645.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,550.0,650.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,650.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,650.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,650.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,650.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,550.0,655.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,655.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,550.0,655.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,550.0,655.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,550.0,655.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,555.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,555.0,645.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,25.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,645.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,50.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,645.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,645.0,100.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,555.0,650.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,25.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,650.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,50.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,650.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,650.0,100.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+2.5,555.0,655.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,555.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,655.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+2.5,555.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+2.5,555.0,655.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+2.5,555.0,655.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,545.0,645.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,545.0,645.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,645.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,545.0,645.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,645.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,545.0,645.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,645.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,545.0,650.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,545.0,650.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,650.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,545.0,650.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,650.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,545.0,650.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,650.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,545.0,655.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,25.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,25.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,545.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,655.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,50.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,50.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,545.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,545.0,655.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,100.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,545.0,655.0,100.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,550.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,550.0,645.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,645.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,645.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,645.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,645.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,645.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,645.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,645.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,645.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,645.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,550.0,650.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,650.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,650.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,650.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,650.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,550.0,655.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,655.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,550.0,655.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,550.0,655.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,550.0,655.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,555.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,555.0,645.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,25.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,645.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,50.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,645.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,645.0,100.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,555.0,650.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,25.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,650.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,50.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,650.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,650.0,100.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+5.0,555.0,655.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,555.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,655.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+5.0,555.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+5.0,555.0,655.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+5.0,555.0,655.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,545.0,645.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,545.0,645.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,645.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,545.0,645.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,645.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,545.0,645.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,645.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,545.0,650.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,545.0,650.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,650.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,545.0,650.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,650.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,545.0,650.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,650.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,545.0,655.0,25.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,25.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,25.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,25.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,545.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,655.0,50.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,50.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,50.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,50.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,545.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,545.0,655.0,100.0,2yr,2 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,100.0,3yr,3 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,100.0,4yr,4 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,545.0,655.0,100.0,5yr90d,5 yr + 90 d,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,550.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,550.0,645.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,645.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,645.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,645.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,645.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,645.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,645.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,645.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,645.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,645.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,550.0,650.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,650.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,650.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,650.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,650.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,550.0,655.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,25.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,25.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,655.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,50.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,50.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,550.0,655.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,550.0,655.0,100.0,5yr,5 yr,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,100.0,5yr30d,5 yr + 30 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,550.0,655.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,555.0,645.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,645.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,555.0,645.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,25.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,645.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,645.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,50.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,645.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,645.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,645.0,100.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,650.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,555.0,650.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,25.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,650.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,650.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,50.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,650.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,650.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,650.0,100.0,5yr90d,5 yr + 90 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,25.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,655.0,25.0,1yr,1 yr,S_C-dominated,S_R-dominated,Hydraulically & mechanically partitioned
+10.0,555.0,655.0,25.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,25.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,25.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,25.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,25.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,25.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,555.0,655.0,50.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,655.0,50.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,655.0,50.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,50.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,50.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,50.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,50.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,50.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie
+10.0,555.0,655.0,100.0,30d,30 d,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,655.0,100.0,1yr,1 yr,Below threshold,S_R-dominated,Hydraulic inactive (mechanical only)
+10.0,555.0,655.0,100.0,2yr,2 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,100.0,3yr,3 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,100.0,4yr,4 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,100.0,5yr,5 yr,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,100.0,5yr30d,5 yr + 30 d,S_R-dominated,S_R-dominated,Co-located
+10.0,555.0,655.0,100.0,5yr90d,5 yr + 90 d,Tied (<5 pp lead),S_R-dominated,Unresolved tie

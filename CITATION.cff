@@ -1,20 +1,27 @@
 cff-version: 1.2.0
-message: "If you use these data or scripts, please cite the Zenodo record."
-title: "Processed data and code for spatiotemporal fault-response partitioning"
+message: "If you use these processed datasets or figure-reproduction scripts, please cite the manuscript and Zenodo archive."
+title: "Processed data and figure-reproduction scripts for structure-resolved hydraulic and geomechanical response-domain separation in a faulted reservoir-caprock system"
 type: dataset
 authors:
   - family-names: Ma
     given-names: Yangqi
+    orcid: "https://orcid.org/0009-0004-7661-0558"
+    affiliation: "College of Mining & School of Mechanics and Engineering, Liaoning Technical University"
   - family-names: Liang
     given-names: Bing
+    affiliation: "School of Mechanics and Engineering, Liaoning Technical University"
   - family-names: Sun
     given-names: Weiji
+    orcid: "https://orcid.org/0000-0003-0106-6303"
+    affiliation: "School of Mechanics and Engineering, Liaoning Technical University"
   - family-names: He
     given-names: Shi
+    affiliation: "China Coal Research Institute"
   - family-names: Liang
     given-names: Bo
-version: 1.0.0
-date-released: 2026-08-20
+    affiliation: "School of Mechanics and Engineering, Liaoning Technical University"
+version: 2.0.0
+date-released: 2026-12-16
 repository-code: "https://github.com/yqma7980/faulted-reservoir-caprock-response-partitioning"
 doi: 10.5281/zenodo.22021733
 license: CC-BY-4.0

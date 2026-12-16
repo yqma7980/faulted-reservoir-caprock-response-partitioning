@@ -1,0 +1,25 @@
+threshold_kpa,cp_code,cp_label,nominal_state,agreeing_definitions,total_definitions
+25.0,30d,30 d,Hydraulic inactive (mechanical only),27,27
+25.0,1yr,1 yr,Hydraulically & mechanically partitioned,27,27
+25.0,2yr,2 yr,Co-located,18,27
+25.0,3yr,3 yr,Co-located,24,27
+25.0,4yr,4 yr,Co-located,18,27
+25.0,5yr,5 yr,Unresolved tie,18,27
+25.0,5yr30d,5 yr + 30 d,Unresolved tie,18,27
+25.0,5yr90d,5 yr + 90 d,Unresolved tie,18,27
+50.0,30d,30 d,Hydraulic inactive (mechanical only),27,27
+50.0,1yr,1 yr,Hydraulic inactive (mechanical only),27,27
+50.0,2yr,2 yr,Co-located,18,27
+50.0,3yr,3 yr,Co-located,24,27
+50.0,4yr,4 yr,Co-located,18,27
+50.0,5yr,5 yr,Unresolved tie,18,27
+50.0,5yr30d,5 yr + 30 d,Unresolved tie,18,27
+50.0,5yr90d,5 yr + 90 d,Unresolved tie,18,27
+100.0,30d,30 d,Hydraulic inactive (mechanical only),27,27
+100.0,1yr,1 yr,Hydraulic inactive (mechanical only),27,27
+100.0,2yr,2 yr,Co-located,18,27
+100.0,3yr,3 yr,Co-located,24,27
+100.0,4yr,4 yr,Co-located,18,27
+100.0,5yr,5 yr,Unresolved tie,18,27
+100.0,5yr30d,5 yr + 30 d,Unresolved tie,18,27
+100.0,5yr90d,5 yr + 90 d,Unresolved tie,18,27

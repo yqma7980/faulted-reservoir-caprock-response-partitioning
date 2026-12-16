@@ -1,0 +1,9 @@
+cp_code,cp_label,max_dpw_pos_kpa,max_dpeq_pos_kpa,diff_kpa,pw_assign_50kpa,peq_assign_50kpa,agree
+30d,30 d,0.0,0.0,0.0,Below threshold,Below threshold,True
+1yr,1 yr,29.17913805477193,29.179138054771997,6.750155989720952e-14,Below threshold,Below threshold,True
+2yr,2 yr,141.43097209028363,141.4309720902836,2.842170943040401e-14,S_R-dominated,S_R-dominated,True
+3yr,3 yr,227.07634469958668,227.0763446995866,8.526512829121202e-14,S_R-dominated,S_R-dominated,True
+4yr,4 yr,312.23043964016665,312.2304396401664,2.2737367544323206e-13,S_R-dominated,S_R-dominated,True
+5yr,5 yr,407.29345664928394,407.2934566492834,5.115907697472721e-13,Tied (<5 pp lead),Tied (<5 pp lead),True
+5yr30d,5 yr + 30 d,397.4148171752502,397.4148171752502,0.0,Tied (<5 pp lead),Tied (<5 pp lead),True
+5yr90d,5 yr + 90 d,379.5388972260523,379.5388972260519,3.979039320256561e-13,Tied (<5 pp lead),Tied (<5 pp lead),True
